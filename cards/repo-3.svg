@@ -20,5 +20,5 @@ text{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-ser
 <text x="24" y="92" font-size="13" class="muted">TypeScript project</text>
 <circle cx="30" cy="114" r="6" fill="#3178c6"/>
 <text x="42" y="118.5" font-size="12.5" class="mono">TypeScript</text>
-<text x="420" y="118.5" font-size="12" text-anchor="end" class="mono muted">updated 13 months ago</text>
+<text x="420" y="118.5" font-size="12" text-anchor="end" class="mono muted">updated 14 months ago</text>
 <path d="M404 46 l10 -10 m-8 0 h8 v8" stroke="#61dafb" stroke-width="2" fill="none" class="fade" style="animation-delay:2.54s"/></g></svg>
